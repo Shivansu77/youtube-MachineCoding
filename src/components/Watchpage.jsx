@@ -13,7 +13,7 @@ const Watchpage = () => {
     dispatch(closeMenu())
   }, [dispatch])
 
-  if (!videoId) return <div>No video selected</div>
+  if (!videoId) return <div>No video selected ..</div>
 
   return (
     <div className="w-full px-4">
